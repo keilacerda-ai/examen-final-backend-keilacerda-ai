@@ -24,17 +24,60 @@ API REST desarrollada con Django REST Framework para la gestión de artistas y �
 - Protección de endpoints.
 - Respuestas JSON.
 
-## Instalación
+# Instalación del proyecto Backend
+
+## 1. Creación del ambiente virtual
+
+Crear un ambiente virtual utilizando Python 3.12:
+
 ```bash
-Creación del ambiente virtual
- py -3.12 -m venv .venv
-Activación del ambiente virtual para PowerShell
+py -3.12 -m venv .venv
+```
+
+## 2. Activación del ambiente virtual
+
+Para PowerShell:
+
+```powershell
 .\.venv\Scripts\Activate.ps1
-Instalación de dependencias de este proyecto
+```
+
+## 3. Instalación de dependencias
+
+Instalar todas las dependencias requeridas por el proyecto:
+
+```bash
 pip install -r requirements.txt
-Generar archivos de migración
+```
+
+---
+
+# Migraciones de la base de datos
+
+Generar los archivos de migración:
+
+```bash
 python manage.py makemigrations
+```
+
+Aplicar las migraciones a la base de datos:
+
+```bash
 python manage.py migrate
-Iniciar servidor
+```
+
+---
+
+# Ejecución del servidor
+
+Iniciar el servidor de desarrollo de Django:
+
+```bash
 python manage.py runserver
-Una vez inicializado el servidor deberá dirigirse al siguiente enlace: http://localhost:8000
+```
+
+Una vez iniciado el servidor, acceder a la aplicación mediante el siguiente enlace:
+
+```
+http://localhost:8000
+```
